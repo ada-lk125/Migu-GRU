@@ -1,0 +1,16 @@
+{
+  "num_layers": 4,
+  "fine_tune_type": "lora",
+  "lora_parameters": {
+    "rank": 8,
+    "scale": 16.0,
+    "dropout": 0.0,
+    "keys": [
+      "mlp.gate_proj",
+      "mlp.up_proj",
+      "mlp.down_proj",
+      "self_attn.q_proj",
+      "self_attn.v_proj"
+    ]
+  }
+}

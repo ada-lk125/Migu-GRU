@@ -1,0 +1,1721 @@
+{
+  "source_sha256": "46cbe918fdcc3c5e60e2690ca599150902171846bd70484b4531fb96870bf1b9",
+  "version": "图1目录V3_含老师确认的球队成立时间",
+  "task_scope": "图1原有规范路径及老师在104题审查后确认的扩展；原图留档与后续新增分别记录。",
+  "raw_tree": {
+    "original_label": "知识层",
+    "interpretation": "node",
+    "children": [
+      {
+        "original_label": "赛事数据知识",
+        "interpretation": "node",
+        "children": [
+          {
+            "original_label": "赛事/赛季",
+            "interpretation": "node",
+            "notes": [
+              "目前只包含足球，赛季暂时先参考这个范围：赛事数据-数据资产盘点；后续系统梳理"
+            ]
+          },
+          {
+            "original_label": "赛程",
+            "interpretation": "node"
+          },
+          {
+            "original_label": "比赛",
+            "interpretation": "node",
+            "children": [
+              {
+                "original_label": "比分",
+                "interpretation": "node"
+              },
+              {
+                "original_label": "阵容",
+                "interpretation": "node"
+              },
+              {
+                "original_label": "比赛事件",
+                "interpretation": "node"
+              },
+              {
+                "original_label": "技术统计",
+                "interpretation": "node"
+              },
+              {
+                "original_label": "主客场",
+                "interpretation": "node"
+              },
+              {
+                "original_label": "场地",
+                "interpretation": "node"
+              },
+              {
+                "original_label": "容量",
+                "interpretation": "node",
+                "notes": [
+                  "原图与场地同级，保留该父子关系；用户确认容量指比赛场地的客容量。"
+                ]
+              }
+            ]
+          },
+          {
+            "original_label": "排名/积分",
+            "interpretation": "node",
+            "notes": [
+              "确认一下接口"
+            ]
+          },
+          {
+            "original_label": "球员/球队统计",
+            "interpretation": "node",
+            "children": [
+              {
+                "original_label": "人物 → 俱乐部/比赛统计成绩",
+                "interpretation": "confirmed_query_association_note",
+                "notes": [
+                  "用户确认是取数关联说明，不是额外分类子层。"
+                ]
+              }
+            ],
+            "notes": [
+              "右侧“人物 → 俱乐部/比赛统计成绩”已由用户解释为查询关联说明。"
+            ]
+          },
+          {
+            "original_label": "比赛状态",
+            "interpretation": "node"
+          }
+        ]
+      },
+      {
+        "original_label": "关系知识",
+        "interpretation": "node",
+        "children": [
+          {
+            "original_label": "赛事组织关系",
+            "interpretation": "node",
+            "children": [
+              {
+                "original_label": "赛事 → 赛季 → 阶段 → 轮次 → 比赛",
+                "interpretation": "arrow_chain"
+              }
+            ]
+          },
+          {
+            "original_label": "参赛关系",
+            "interpretation": "node",
+            "children": [
+              {
+                "original_label": "球队 → 赛事/赛季/比赛",
+                "interpretation": "arrow_relation"
+              },
+              {
+                "original_label": "运动员 → 赛事/比赛",
+                "interpretation": "arrow_relation"
+              }
+            ]
+          },
+          {
+            "original_label": "从属关系",
+            "interpretation": "node",
+            "children": [
+              {
+                "original_label": "运动员 → 球队",
+                "interpretation": "arrow_relation",
+                "notes": [
+                  "添加时间范围后接入"
+                ]
+              },
+              {
+                "original_label": "教练 → 球队",
+                "interpretation": "arrow_relation",
+                "notes": [
+                  "添加时间范围后接入"
+                ]
+              }
+            ]
+          },
+          {
+            "original_label": "事件关系",
+            "interpretation": "node",
+            "children": [
+              {
+                "original_label": "人物 → 伤病事件",
+                "interpretation": "arrow_relation"
+              },
+              {
+                "original_label": "人物 → 转会事件",
+                "interpretation": "arrow_relation"
+              },
+              {
+                "original_label": "人物 → 荣誉记录",
+                "interpretation": "arrow_relation"
+              },
+              {
+                "original_label": "球队 → 荣誉记录",
+                "interpretation": "arrow_relation"
+              },
+              {
+                "original_label": "赛事 → 历史记录",
+                "interpretation": "arrow_relation"
+              },
+              {
+                "original_label": "赛事 → 赞助商、商业规则",
+                "interpretation": "arrow_relation",
+                "notes": [
+                  "暂时没有"
+                ]
+              },
+              {
+                "original_label": "运动员 → 大图、视频（对应赛事）",
+                "interpretation": "arrow_relation"
+              },
+              {
+                "original_label": "赛事 → 大图、视频",
+                "interpretation": "arrow_relation"
+              }
+            ]
+          },
+          {
+            "original_label": "内容关系",
+            "interpretation": "node",
+            "children": [
+              {
+                "original_label": "内容 → 球员/球队/比赛/赛事",
+                "interpretation": "arrow_relation"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "original_label": "专业背景知识",
+        "interpretation": "node",
+        "children": [
+          {
+            "original_label": "赛事知识",
+            "interpretation": "node",
+            "children": [
+              {
+                "original_label": "基础资料",
+                "interpretation": "node",
+                "notes": [
+                  "右侧“头部团队、赛事特点”已由用户确认只是举例。"
+                ]
+              },
+              {
+                "original_label": "赛事规则",
+                "interpretation": "node",
+                "children": [
+                  {
+                    "original_label": "比赛规则",
+                    "interpretation": "node"
+                  },
+                  {
+                    "original_label": "排名规则",
+                    "interpretation": "node"
+                  },
+                  {
+                    "original_label": "晋级规则",
+                    "interpretation": "node"
+                  },
+                  {
+                    "original_label": "积分规则",
+                    "interpretation": "node"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "original_label": "球员知识",
+            "interpretation": "node",
+            "children": [
+              {
+                "original_label": "中文名/英文名、别名、国籍、出生日期/年龄、身高/体重、场上位置、球衣号码、当前球队、个人照片、个人简介、身价、薪资",
+                "interpretation": "confirmed_aggregate_player_knowledge",
+                "notes": [
+                  "用户确认整组资料统一归球员知识，不拆字段。",
+                  "原图灰色“输入文本”为图内备注。"
+                ]
+              },
+              {
+                "original_label": "技术特色",
+                "interpretation": "node"
+              },
+              {
+                "original_label": "人物故事",
+                "interpretation": "node"
+              }
+            ]
+          },
+          {
+            "original_label": "球队知识",
+            "interpretation": "node",
+            "children": [
+              {
+                "original_label": "基础资料：队徽、球队大图、全队合影、主客场球衣",
+                "interpretation": "prefixed_field_list"
+              },
+              {
+                "original_label": "团队技术特色",
+                "interpretation": "node"
+              },
+              {
+                "original_label": "球队故事",
+                "interpretation": "node"
+              },
+              {
+                "original_label": "球队成员：对应位置、球衣号码",
+                "interpretation": "prefixed_field_list"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "original_label": "动态内容知识",
+        "interpretation": "node",
+        "children": [
+          {
+            "original_label": "新闻",
+            "interpretation": "node"
+          },
+          {
+            "original_label": "采访",
+            "interpretation": "node"
+          },
+          {
+            "original_label": "伤病",
+            "interpretation": "node"
+          },
+          {
+            "original_label": "转会",
+            "interpretation": "node"
+          },
+          {
+            "original_label": "官方公告",
+            "interpretation": "node"
+          },
+          {
+            "original_label": "赛前前瞻",
+            "interpretation": "node"
+          },
+          {
+            "original_label": "赛后总结",
+            "interpretation": "node"
+          }
+        ]
+      },
+      {
+        "original_label": "AI资产",
+        "interpretation": "node",
+        "children": [
+          {
+            "original_label": "赛事内容资产",
+            "interpretation": "node",
+            "children": [
+              {
+                "original_label": "赛前看点",
+                "interpretation": "node"
+              },
+              {
+                "original_label": "赛后总结",
+                "interpretation": "node"
+              },
+              {
+                "original_label": "赛事日报",
+                "interpretation": "node"
+              }
+            ]
+          },
+          {
+            "original_label": "分析资产",
+            "interpretation": "node",
+            "children": [
+              {
+                "original_label": "球员表现分析",
+                "interpretation": "node"
+              },
+              {
+                "original_label": "球队表现分析",
+                "interpretation": "node"
+              },
+              {
+                "original_label": "战术分析",
+                "interpretation": "node"
+              },
+              {
+                "original_label": "赛中形势分析",
+                "interpretation": "node"
+              }
+            ]
+          },
+          {
+            "original_label": "赛场实时数据",
+            "interpretation": "node",
+            "children": [
+              {
+                "original_label": "球员坐标",
+                "interpretation": "node"
+              },
+              {
+                "original_label": "球/器材坐标",
+                "interpretation": "node"
+              },
+              {
+                "original_label": "运动轨迹",
+                "interpretation": "node"
+              },
+              {
+                "original_label": "落点",
+                "interpretation": "node"
+              },
+              {
+                "original_label": "击球点/触球点",
+                "interpretation": "node"
+              },
+              {
+                "original_label": "速度/加速度",
+                "interpretation": "node"
+              },
+              {
+                "original_label": "跑动距离",
+                "interpretation": "node"
+              },
+              {
+                "original_label": "热区",
+                "interpretation": "node"
+              },
+              {
+                "original_label": "空间位置/阵型变化",
+                "interpretation": "node"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "original_label": "联网搜数据",
+        "interpretation": "node",
+        "children": [
+          {
+            "original_label": "数据知识沉淀治理",
+            "interpretation": "node"
+          }
+        ]
+      }
+    ]
+  },
+  "normalized_endpoint_paths": [
+    {
+      "path": "赛事数据知识—赛事",
+      "segments": [
+        "赛事数据知识",
+        "赛事"
+      ],
+      "original_path": "赛事数据知识—赛事/赛季",
+      "normalization_rule": "用户授权按语义拆分斜杠并列项；共享后缀按原意补全。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "赛事数据知识—赛季",
+      "segments": [
+        "赛事数据知识",
+        "赛季"
+      ],
+      "original_path": "赛事数据知识—赛事/赛季",
+      "normalization_rule": "用户授权按语义拆分斜杠并列项；共享后缀按原意补全。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "赛事数据知识—赛程",
+      "segments": [
+        "赛事数据知识",
+        "赛程"
+      ],
+      "original_path": "赛事数据知识—赛程",
+      "normalization_rule": "保留原图标签；颜色不参与分类判断。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "赛事数据知识—比赛—比分",
+      "segments": [
+        "赛事数据知识",
+        "比赛",
+        "比分"
+      ],
+      "original_path": "赛事数据知识—比赛—比分",
+      "normalization_rule": "保留原图标签；颜色不参与分类判断。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "赛事数据知识—比赛—阵容",
+      "segments": [
+        "赛事数据知识",
+        "比赛",
+        "阵容"
+      ],
+      "original_path": "赛事数据知识—比赛—阵容",
+      "normalization_rule": "保留原图标签；颜色不参与分类判断。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "赛事数据知识—比赛—比赛事件",
+      "segments": [
+        "赛事数据知识",
+        "比赛",
+        "比赛事件"
+      ],
+      "original_path": "赛事数据知识—比赛—比赛事件",
+      "normalization_rule": "保留原图标签；颜色不参与分类判断。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "赛事数据知识—比赛—技术统计",
+      "segments": [
+        "赛事数据知识",
+        "比赛",
+        "技术统计"
+      ],
+      "original_path": "赛事数据知识—比赛—技术统计",
+      "normalization_rule": "保留原图标签；颜色不参与分类判断。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "赛事数据知识—比赛—主客场",
+      "segments": [
+        "赛事数据知识",
+        "比赛",
+        "主客场"
+      ],
+      "original_path": "赛事数据知识—比赛—主客场",
+      "normalization_rule": "保留原图标签；颜色不参与分类判断。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "赛事数据知识—比赛—场地",
+      "segments": [
+        "赛事数据知识",
+        "比赛",
+        "场地"
+      ],
+      "original_path": "赛事数据知识—比赛—场地",
+      "normalization_rule": "保留原图标签；颜色不参与分类判断。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "赛事数据知识—比赛—容量",
+      "segments": [
+        "赛事数据知识",
+        "比赛",
+        "容量"
+      ],
+      "original_path": "赛事数据知识—比赛—容量",
+      "normalization_rule": "用户确认指比赛场地的客容量；仅补释义，保留原图父子关系。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论",
+      "meaning": "比赛场地的客容量"
+    },
+    {
+      "path": "赛事数据知识—排名",
+      "segments": [
+        "赛事数据知识",
+        "排名"
+      ],
+      "original_path": "赛事数据知识—排名/积分",
+      "normalization_rule": "用户授权按语义拆分斜杠并列项；共享后缀按原意补全。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "赛事数据知识—积分",
+      "segments": [
+        "赛事数据知识",
+        "积分"
+      ],
+      "original_path": "赛事数据知识—排名/积分",
+      "normalization_rule": "用户授权按语义拆分斜杠并列项；共享后缀按原意补全。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "赛事数据知识—球员统计",
+      "segments": [
+        "赛事数据知识",
+        "球员统计"
+      ],
+      "original_path": "赛事数据知识—球员/球队统计",
+      "normalization_rule": "用户授权按语义拆分斜杠并列项；共享后缀按原意补全。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "赛事数据知识—球队统计",
+      "segments": [
+        "赛事数据知识",
+        "球队统计"
+      ],
+      "original_path": "赛事数据知识—球员/球队统计",
+      "normalization_rule": "用户授权按语义拆分斜杠并列项；共享后缀按原意补全。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "赛事数据知识—比赛状态",
+      "segments": [
+        "赛事数据知识",
+        "比赛状态"
+      ],
+      "original_path": "赛事数据知识—比赛状态",
+      "normalization_rule": "保留原图标签；颜色不参与分类判断。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "关系知识—赛事组织关系—赛事—赛季—阶段—轮次—比赛",
+      "segments": [
+        "关系知识",
+        "赛事组织关系",
+        "赛事",
+        "赛季",
+        "阶段",
+        "轮次",
+        "比赛"
+      ],
+      "original_path": "关系知识—赛事组织关系—赛事 → 赛季 → 阶段 → 轮次 → 比赛",
+      "normalization_rule": "只展开明示箭头端点；末端斜杠实体作为并列关系分别列出，不串成实体链。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "关系知识—参赛关系—球队—赛事",
+      "segments": [
+        "关系知识",
+        "参赛关系",
+        "球队",
+        "赛事"
+      ],
+      "original_path": "关系知识—参赛关系—球队 → 赛事/赛季/比赛",
+      "normalization_rule": "只展开明示箭头端点；末端斜杠实体作为并列关系分别列出，不串成实体链。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "关系知识—参赛关系—球队—赛季",
+      "segments": [
+        "关系知识",
+        "参赛关系",
+        "球队",
+        "赛季"
+      ],
+      "original_path": "关系知识—参赛关系—球队 → 赛事/赛季/比赛",
+      "normalization_rule": "只展开明示箭头端点；末端斜杠实体作为并列关系分别列出，不串成实体链。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "关系知识—参赛关系—球队—比赛",
+      "segments": [
+        "关系知识",
+        "参赛关系",
+        "球队",
+        "比赛"
+      ],
+      "original_path": "关系知识—参赛关系—球队 → 赛事/赛季/比赛",
+      "normalization_rule": "只展开明示箭头端点；末端斜杠实体作为并列关系分别列出，不串成实体链。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "关系知识—参赛关系—运动员—赛事",
+      "segments": [
+        "关系知识",
+        "参赛关系",
+        "运动员",
+        "赛事"
+      ],
+      "original_path": "关系知识—参赛关系—运动员 → 赛事/比赛",
+      "normalization_rule": "只展开明示箭头端点；末端斜杠实体作为并列关系分别列出，不串成实体链。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "关系知识—参赛关系—运动员—比赛",
+      "segments": [
+        "关系知识",
+        "参赛关系",
+        "运动员",
+        "比赛"
+      ],
+      "original_path": "关系知识—参赛关系—运动员 → 赛事/比赛",
+      "normalization_rule": "只展开明示箭头端点；末端斜杠实体作为并列关系分别列出，不串成实体链。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "关系知识—从属关系—运动员—球队",
+      "segments": [
+        "关系知识",
+        "从属关系",
+        "运动员",
+        "球队"
+      ],
+      "original_path": "关系知识—从属关系—运动员 → 球队",
+      "normalization_rule": "只展开明示箭头端点；末端斜杠实体作为并列关系分别列出，不串成实体链。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "关系知识—从属关系—教练—球队",
+      "segments": [
+        "关系知识",
+        "从属关系",
+        "教练",
+        "球队"
+      ],
+      "original_path": "关系知识—从属关系—教练 → 球队",
+      "normalization_rule": "只展开明示箭头端点；末端斜杠实体作为并列关系分别列出，不串成实体链。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "关系知识—事件关系—人物—伤病事件",
+      "segments": [
+        "关系知识",
+        "事件关系",
+        "人物",
+        "伤病事件"
+      ],
+      "original_path": "关系知识—事件关系—人物 → 伤病事件",
+      "normalization_rule": "只展开明示箭头端点；末端斜杠实体作为并列关系分别列出，不串成实体链。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "关系知识—事件关系—人物—转会事件",
+      "segments": [
+        "关系知识",
+        "事件关系",
+        "人物",
+        "转会事件"
+      ],
+      "original_path": "关系知识—事件关系—人物 → 转会事件",
+      "normalization_rule": "只展开明示箭头端点；末端斜杠实体作为并列关系分别列出，不串成实体链。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "关系知识—事件关系—人物—荣誉记录",
+      "segments": [
+        "关系知识",
+        "事件关系",
+        "人物",
+        "荣誉记录"
+      ],
+      "original_path": "关系知识—事件关系—人物 → 荣誉记录",
+      "normalization_rule": "只展开明示箭头端点；末端斜杠实体作为并列关系分别列出，不串成实体链。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "关系知识—事件关系—球队—荣誉记录",
+      "segments": [
+        "关系知识",
+        "事件关系",
+        "球队",
+        "荣誉记录"
+      ],
+      "original_path": "关系知识—事件关系—球队 → 荣誉记录",
+      "normalization_rule": "只展开明示箭头端点；末端斜杠实体作为并列关系分别列出，不串成实体链。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "关系知识—事件关系—赛事—历史记录",
+      "segments": [
+        "关系知识",
+        "事件关系",
+        "赛事",
+        "历史记录"
+      ],
+      "original_path": "关系知识—事件关系—赛事 → 历史记录",
+      "normalization_rule": "只展开明示箭头端点；末端斜杠实体作为并列关系分别列出，不串成实体链。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "关系知识—事件关系—赛事—赞助商、商业规则",
+      "segments": [
+        "关系知识",
+        "事件关系",
+        "赛事",
+        "赞助商、商业规则"
+      ],
+      "original_path": "关系知识—事件关系—赛事 → 赞助商、商业规则",
+      "normalization_rule": "只展开明示箭头端点；末端斜杠实体作为并列关系分别列出，不串成实体链。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "关系知识—事件关系—运动员—大图、视频（对应赛事）",
+      "segments": [
+        "关系知识",
+        "事件关系",
+        "运动员",
+        "大图、视频（对应赛事）"
+      ],
+      "original_path": "关系知识—事件关系—运动员 → 大图、视频（对应赛事）",
+      "normalization_rule": "只展开明示箭头端点；末端斜杠实体作为并列关系分别列出，不串成实体链。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "关系知识—事件关系—赛事—大图、视频",
+      "segments": [
+        "关系知识",
+        "事件关系",
+        "赛事",
+        "大图、视频"
+      ],
+      "original_path": "关系知识—事件关系—赛事 → 大图、视频",
+      "normalization_rule": "只展开明示箭头端点；末端斜杠实体作为并列关系分别列出，不串成实体链。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "关系知识—内容关系—内容—球员",
+      "segments": [
+        "关系知识",
+        "内容关系",
+        "内容",
+        "球员"
+      ],
+      "original_path": "关系知识—内容关系—内容 → 球员/球队/比赛/赛事",
+      "normalization_rule": "只展开明示箭头端点；末端斜杠实体作为并列关系分别列出，不串成实体链。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "关系知识—内容关系—内容—球队",
+      "segments": [
+        "关系知识",
+        "内容关系",
+        "内容",
+        "球队"
+      ],
+      "original_path": "关系知识—内容关系—内容 → 球员/球队/比赛/赛事",
+      "normalization_rule": "只展开明示箭头端点；末端斜杠实体作为并列关系分别列出，不串成实体链。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "关系知识—内容关系—内容—比赛",
+      "segments": [
+        "关系知识",
+        "内容关系",
+        "内容",
+        "比赛"
+      ],
+      "original_path": "关系知识—内容关系—内容 → 球员/球队/比赛/赛事",
+      "normalization_rule": "只展开明示箭头端点；末端斜杠实体作为并列关系分别列出，不串成实体链。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "关系知识—内容关系—内容—赛事",
+      "segments": [
+        "关系知识",
+        "内容关系",
+        "内容",
+        "赛事"
+      ],
+      "original_path": "关系知识—内容关系—内容 → 球员/球队/比赛/赛事",
+      "normalization_rule": "只展开明示箭头端点；末端斜杠实体作为并列关系分别列出，不串成实体链。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "专业背景知识—赛事知识—基础资料",
+      "segments": [
+        "专业背景知识",
+        "赛事知识",
+        "基础资料"
+      ],
+      "original_path": "专业背景知识—赛事知识—基础资料",
+      "normalization_rule": "保留原图标签；颜色不参与分类判断。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "专业背景知识—赛事知识—赛事规则—比赛规则",
+      "segments": [
+        "专业背景知识",
+        "赛事知识",
+        "赛事规则",
+        "比赛规则"
+      ],
+      "original_path": "专业背景知识—赛事知识—赛事规则—比赛规则",
+      "normalization_rule": "保留原图标签；颜色不参与分类判断。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "专业背景知识—赛事知识—赛事规则—排名规则",
+      "segments": [
+        "专业背景知识",
+        "赛事知识",
+        "赛事规则",
+        "排名规则"
+      ],
+      "original_path": "专业背景知识—赛事知识—赛事规则—排名规则",
+      "normalization_rule": "保留原图标签；颜色不参与分类判断。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "专业背景知识—赛事知识—赛事规则—晋级规则",
+      "segments": [
+        "专业背景知识",
+        "赛事知识",
+        "赛事规则",
+        "晋级规则"
+      ],
+      "original_path": "专业背景知识—赛事知识—赛事规则—晋级规则",
+      "normalization_rule": "保留原图标签；颜色不参与分类判断。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "专业背景知识—赛事知识—赛事规则—积分规则",
+      "segments": [
+        "专业背景知识",
+        "赛事知识",
+        "赛事规则",
+        "积分规则"
+      ],
+      "original_path": "专业背景知识—赛事知识—赛事规则—积分规则",
+      "normalization_rule": "保留原图标签；颜色不参与分类判断。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "专业背景知识—球员知识",
+      "segments": [
+        "专业背景知识",
+        "球员知识"
+      ],
+      "original_path": "专业背景知识—球员知识—中文名/英文名、别名、国籍、出生日期/年龄、身高/体重、场上位置、球衣号码、当前球队、个人照片、个人简介、身价、薪资",
+      "normalization_rule": "用户确认资料整组为一个知识节点，统一使用“专业背景知识—球员知识”；原资料字段不再独立分类。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "专业背景知识—球员知识—技术特色",
+      "segments": [
+        "专业背景知识",
+        "球员知识",
+        "技术特色"
+      ],
+      "original_path": "专业背景知识—球员知识—技术特色",
+      "normalization_rule": "保留原图标签；颜色不参与分类判断。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "专业背景知识—球员知识—人物故事",
+      "segments": [
+        "专业背景知识",
+        "球员知识",
+        "人物故事"
+      ],
+      "original_path": "专业背景知识—球员知识—人物故事",
+      "normalization_rule": "保留原图标签；颜色不参与分类判断。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "专业背景知识—球队知识—基础资料—队徽",
+      "segments": [
+        "专业背景知识",
+        "球队知识",
+        "基础资料",
+        "队徽"
+      ],
+      "original_path": "专业背景知识—球队知识—基础资料：队徽、球队大图、全队合影、主客场球衣",
+      "normalization_rule": "沿用原图既有球队资料/成员前缀及上轮明示的字段规范化；用户此次只禁止细分球员资料，未扩展到球队字段。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "专业背景知识—球队知识—基础资料—球队大图",
+      "segments": [
+        "专业背景知识",
+        "球队知识",
+        "基础资料",
+        "球队大图"
+      ],
+      "original_path": "专业背景知识—球队知识—基础资料：队徽、球队大图、全队合影、主客场球衣",
+      "normalization_rule": "沿用原图既有球队资料/成员前缀及上轮明示的字段规范化；用户此次只禁止细分球员资料，未扩展到球队字段。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "专业背景知识—球队知识—基础资料—全队合影",
+      "segments": [
+        "专业背景知识",
+        "球队知识",
+        "基础资料",
+        "全队合影"
+      ],
+      "original_path": "专业背景知识—球队知识—基础资料：队徽、球队大图、全队合影、主客场球衣",
+      "normalization_rule": "沿用原图既有球队资料/成员前缀及上轮明示的字段规范化；用户此次只禁止细分球员资料，未扩展到球队字段。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "专业背景知识—球队知识—基础资料—主客场球衣",
+      "segments": [
+        "专业背景知识",
+        "球队知识",
+        "基础资料",
+        "主客场球衣"
+      ],
+      "original_path": "专业背景知识—球队知识—基础资料：队徽、球队大图、全队合影、主客场球衣",
+      "normalization_rule": "沿用原图既有球队资料/成员前缀及上轮明示的字段规范化；用户此次只禁止细分球员资料，未扩展到球队字段。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "专业背景知识—球队知识—基础资料—成立时间",
+      "segments": [
+        "专业背景知识",
+        "球队知识",
+        "基础资料",
+        "成立时间"
+      ],
+      "original_path": null,
+      "normalization_rule": "老师在104题审查后确认，将球队成立时间在球队基础资料下单列。",
+      "status": "已确认新增；非图1原有节点"
+    },
+    {
+      "path": "专业背景知识—球队知识—团队技术特色",
+      "segments": [
+        "专业背景知识",
+        "球队知识",
+        "团队技术特色"
+      ],
+      "original_path": "专业背景知识—球队知识—团队技术特色",
+      "normalization_rule": "保留原图标签；颜色不参与分类判断。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "专业背景知识—球队知识—球队故事",
+      "segments": [
+        "专业背景知识",
+        "球队知识",
+        "球队故事"
+      ],
+      "original_path": "专业背景知识—球队知识—球队故事",
+      "normalization_rule": "保留原图标签；颜色不参与分类判断。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "专业背景知识—球队知识—球队成员—对应位置",
+      "segments": [
+        "专业背景知识",
+        "球队知识",
+        "球队成员",
+        "对应位置"
+      ],
+      "original_path": "专业背景知识—球队知识—球队成员：对应位置、球衣号码",
+      "normalization_rule": "沿用原图既有球队资料/成员前缀及上轮明示的字段规范化；用户此次只禁止细分球员资料，未扩展到球队字段。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "专业背景知识—球队知识—球队成员—球衣号码",
+      "segments": [
+        "专业背景知识",
+        "球队知识",
+        "球队成员",
+        "球衣号码"
+      ],
+      "original_path": "专业背景知识—球队知识—球队成员：对应位置、球衣号码",
+      "normalization_rule": "沿用原图既有球队资料/成员前缀及上轮明示的字段规范化；用户此次只禁止细分球员资料，未扩展到球队字段。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "动态内容知识—新闻",
+      "segments": [
+        "动态内容知识",
+        "新闻"
+      ],
+      "original_path": "动态内容知识—新闻",
+      "normalization_rule": "保留原图标签；颜色不参与分类判断。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "动态内容知识—采访",
+      "segments": [
+        "动态内容知识",
+        "采访"
+      ],
+      "original_path": "动态内容知识—采访",
+      "normalization_rule": "保留原图标签；颜色不参与分类判断。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "动态内容知识—伤病",
+      "segments": [
+        "动态内容知识",
+        "伤病"
+      ],
+      "original_path": "动态内容知识—伤病",
+      "normalization_rule": "保留原图标签；颜色不参与分类判断。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "动态内容知识—转会",
+      "segments": [
+        "动态内容知识",
+        "转会"
+      ],
+      "original_path": "动态内容知识—转会",
+      "normalization_rule": "保留原图标签；颜色不参与分类判断。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "动态内容知识—官方公告",
+      "segments": [
+        "动态内容知识",
+        "官方公告"
+      ],
+      "original_path": "动态内容知识—官方公告",
+      "normalization_rule": "保留原图标签；颜色不参与分类判断。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "动态内容知识—赛前前瞻",
+      "segments": [
+        "动态内容知识",
+        "赛前前瞻"
+      ],
+      "original_path": "动态内容知识—赛前前瞻",
+      "normalization_rule": "保留原图标签；颜色不参与分类判断。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "动态内容知识—赛后总结",
+      "segments": [
+        "动态内容知识",
+        "赛后总结"
+      ],
+      "original_path": "动态内容知识—赛后总结",
+      "normalization_rule": "保留原图标签；颜色不参与分类判断。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "AI资产—赛事内容资产—赛前看点",
+      "segments": [
+        "AI资产",
+        "赛事内容资产",
+        "赛前看点"
+      ],
+      "original_path": "AI资产—赛事内容资产—赛前看点",
+      "normalization_rule": "保留原图标签；颜色不参与分类判断。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "AI资产—赛事内容资产—赛后总结",
+      "segments": [
+        "AI资产",
+        "赛事内容资产",
+        "赛后总结"
+      ],
+      "original_path": "AI资产—赛事内容资产—赛后总结",
+      "normalization_rule": "保留原图标签；颜色不参与分类判断。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "AI资产—赛事内容资产—赛事日报",
+      "segments": [
+        "AI资产",
+        "赛事内容资产",
+        "赛事日报"
+      ],
+      "original_path": "AI资产—赛事内容资产—赛事日报",
+      "normalization_rule": "保留原图标签；颜色不参与分类判断。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "AI资产—分析资产—球员表现分析",
+      "segments": [
+        "AI资产",
+        "分析资产",
+        "球员表现分析"
+      ],
+      "original_path": "AI资产—分析资产—球员表现分析",
+      "normalization_rule": "保留原图标签；颜色不参与分类判断。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "AI资产—分析资产—球队表现分析",
+      "segments": [
+        "AI资产",
+        "分析资产",
+        "球队表现分析"
+      ],
+      "original_path": "AI资产—分析资产—球队表现分析",
+      "normalization_rule": "保留原图标签；颜色不参与分类判断。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "AI资产—分析资产—战术分析",
+      "segments": [
+        "AI资产",
+        "分析资产",
+        "战术分析"
+      ],
+      "original_path": "AI资产—分析资产—战术分析",
+      "normalization_rule": "保留原图标签；颜色不参与分类判断。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "AI资产—分析资产—赛中形势分析",
+      "segments": [
+        "AI资产",
+        "分析资产",
+        "赛中形势分析"
+      ],
+      "original_path": "AI资产—分析资产—赛中形势分析",
+      "normalization_rule": "保留原图标签；颜色不参与分类判断。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "AI资产—赛场实时数据—球员坐标",
+      "segments": [
+        "AI资产",
+        "赛场实时数据",
+        "球员坐标"
+      ],
+      "original_path": "AI资产—赛场实时数据—球员坐标",
+      "normalization_rule": "保留原图标签；颜色不参与分类判断。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "AI资产—赛场实时数据—球坐标",
+      "segments": [
+        "AI资产",
+        "赛场实时数据",
+        "球坐标"
+      ],
+      "original_path": "AI资产—赛场实时数据—球/器材坐标",
+      "normalization_rule": "用户授权按语义拆分斜杠并列项；共享后缀按原意补全。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "AI资产—赛场实时数据—器材坐标",
+      "segments": [
+        "AI资产",
+        "赛场实时数据",
+        "器材坐标"
+      ],
+      "original_path": "AI资产—赛场实时数据—球/器材坐标",
+      "normalization_rule": "用户授权按语义拆分斜杠并列项；共享后缀按原意补全。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "AI资产—赛场实时数据—运动轨迹",
+      "segments": [
+        "AI资产",
+        "赛场实时数据",
+        "运动轨迹"
+      ],
+      "original_path": "AI资产—赛场实时数据—运动轨迹",
+      "normalization_rule": "保留原图标签；颜色不参与分类判断。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "AI资产—赛场实时数据—落点",
+      "segments": [
+        "AI资产",
+        "赛场实时数据",
+        "落点"
+      ],
+      "original_path": "AI资产—赛场实时数据—落点",
+      "normalization_rule": "保留原图标签；颜色不参与分类判断。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "AI资产—赛场实时数据—击球点",
+      "segments": [
+        "AI资产",
+        "赛场实时数据",
+        "击球点"
+      ],
+      "original_path": "AI资产—赛场实时数据—击球点/触球点",
+      "normalization_rule": "用户授权按语义拆分斜杠并列项；共享后缀按原意补全。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "AI资产—赛场实时数据—触球点",
+      "segments": [
+        "AI资产",
+        "赛场实时数据",
+        "触球点"
+      ],
+      "original_path": "AI资产—赛场实时数据—击球点/触球点",
+      "normalization_rule": "用户授权按语义拆分斜杠并列项；共享后缀按原意补全。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "AI资产—赛场实时数据—速度",
+      "segments": [
+        "AI资产",
+        "赛场实时数据",
+        "速度"
+      ],
+      "original_path": "AI资产—赛场实时数据—速度/加速度",
+      "normalization_rule": "用户授权按语义拆分斜杠并列项；共享后缀按原意补全。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "AI资产—赛场实时数据—加速度",
+      "segments": [
+        "AI资产",
+        "赛场实时数据",
+        "加速度"
+      ],
+      "original_path": "AI资产—赛场实时数据—速度/加速度",
+      "normalization_rule": "用户授权按语义拆分斜杠并列项；共享后缀按原意补全。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "AI资产—赛场实时数据—跑动距离",
+      "segments": [
+        "AI资产",
+        "赛场实时数据",
+        "跑动距离"
+      ],
+      "original_path": "AI资产—赛场实时数据—跑动距离",
+      "normalization_rule": "保留原图标签；颜色不参与分类判断。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "AI资产—赛场实时数据—热区",
+      "segments": [
+        "AI资产",
+        "赛场实时数据",
+        "热区"
+      ],
+      "original_path": "AI资产—赛场实时数据—热区",
+      "normalization_rule": "保留原图标签；颜色不参与分类判断。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "AI资产—赛场实时数据—空间位置",
+      "segments": [
+        "AI资产",
+        "赛场实时数据",
+        "空间位置"
+      ],
+      "original_path": "AI资产—赛场实时数据—空间位置/阵型变化",
+      "normalization_rule": "用户授权按语义拆分斜杠并列项；共享后缀按原意补全。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "AI资产—赛场实时数据—阵型变化",
+      "segments": [
+        "AI资产",
+        "赛场实时数据",
+        "阵型变化"
+      ],
+      "original_path": "AI资产—赛场实时数据—空间位置/阵型变化",
+      "normalization_rule": "用户授权按语义拆分斜杠并列项；共享后缀按原意补全。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    },
+    {
+      "path": "联网搜数据—数据知识沉淀治理",
+      "segments": [
+        "联网搜数据",
+        "数据知识沉淀治理"
+      ],
+      "original_path": "联网搜数据—数据知识沉淀治理",
+      "normalization_rule": "保留原图标签；颜色不参与分类判断。",
+      "status": "依据图1及用户补充确认的目录路径；不是具体题目或资产核验结论"
+    }
+  ],
+  "normalization_correspondence": [
+    {
+      "original_label": "赛事/赛季",
+      "normalized_paths": [
+        "赛事数据知识—赛事",
+        "赛事数据知识—赛季"
+      ],
+      "rule": "并列对象或不同指标拆开；“统计”“坐标”按共享后缀补全，未新增原图未表达的概念。"
+    },
+    {
+      "original_label": "赛事数据知识—比赛—容量",
+      "normalized_paths": [
+        "赛事数据知识—比赛—容量"
+      ],
+      "rule": "仅补“比赛场地客容量”的释义，不变更原图父子关系。"
+    },
+    {
+      "original_label": "排名/积分",
+      "normalized_paths": [
+        "赛事数据知识—排名",
+        "赛事数据知识—积分"
+      ],
+      "rule": "并列对象或不同指标拆开；“统计”“坐标”按共享后缀补全，未新增原图未表达的概念。"
+    },
+    {
+      "original_label": "球员/球队统计",
+      "normalized_paths": [
+        "赛事数据知识—球员统计",
+        "赛事数据知识—球队统计"
+      ],
+      "rule": "并列对象或不同指标拆开；“统计”“坐标”按共享后缀补全，未新增原图未表达的概念。"
+    },
+    {
+      "original_label": "赛事 → 赛季 → 阶段 → 轮次 → 比赛",
+      "normalized_paths": [
+        "关系知识—赛事组织关系—赛事—赛季—阶段—轮次—比赛"
+      ],
+      "rule": "箭头表示关系；斜杠末端为并列目标，分别成路径。"
+    },
+    {
+      "original_label": "球队 → 赛事/赛季/比赛",
+      "normalized_paths": [
+        "关系知识—参赛关系—球队—赛事",
+        "关系知识—参赛关系—球队—赛季",
+        "关系知识—参赛关系—球队—比赛"
+      ],
+      "rule": "箭头表示关系；斜杠末端为并列目标，分别成路径。"
+    },
+    {
+      "original_label": "运动员 → 赛事/比赛",
+      "normalized_paths": [
+        "关系知识—参赛关系—运动员—赛事",
+        "关系知识—参赛关系—运动员—比赛"
+      ],
+      "rule": "箭头表示关系；斜杠末端为并列目标，分别成路径。"
+    },
+    {
+      "original_label": "运动员 → 球队",
+      "normalized_paths": [
+        "关系知识—从属关系—运动员—球队"
+      ],
+      "rule": "箭头表示关系；斜杠末端为并列目标，分别成路径。"
+    },
+    {
+      "original_label": "教练 → 球队",
+      "normalized_paths": [
+        "关系知识—从属关系—教练—球队"
+      ],
+      "rule": "箭头表示关系；斜杠末端为并列目标，分别成路径。"
+    },
+    {
+      "original_label": "人物 → 伤病事件",
+      "normalized_paths": [
+        "关系知识—事件关系—人物—伤病事件"
+      ],
+      "rule": "箭头表示关系；斜杠末端为并列目标，分别成路径。"
+    },
+    {
+      "original_label": "人物 → 转会事件",
+      "normalized_paths": [
+        "关系知识—事件关系—人物—转会事件"
+      ],
+      "rule": "箭头表示关系；斜杠末端为并列目标，分别成路径。"
+    },
+    {
+      "original_label": "人物 → 荣誉记录",
+      "normalized_paths": [
+        "关系知识—事件关系—人物—荣誉记录"
+      ],
+      "rule": "箭头表示关系；斜杠末端为并列目标，分别成路径。"
+    },
+    {
+      "original_label": "球队 → 荣誉记录",
+      "normalized_paths": [
+        "关系知识—事件关系—球队—荣誉记录"
+      ],
+      "rule": "箭头表示关系；斜杠末端为并列目标，分别成路径。"
+    },
+    {
+      "original_label": "赛事 → 历史记录",
+      "normalized_paths": [
+        "关系知识—事件关系—赛事—历史记录"
+      ],
+      "rule": "箭头表示关系；斜杠末端为并列目标，分别成路径。"
+    },
+    {
+      "original_label": "赛事 → 赞助商、商业规则",
+      "normalized_paths": [
+        "关系知识—事件关系—赛事—赞助商、商业规则"
+      ],
+      "rule": "箭头表示关系；斜杠末端为并列目标，分别成路径。"
+    },
+    {
+      "original_label": "运动员 → 大图、视频（对应赛事）",
+      "normalized_paths": [
+        "关系知识—事件关系—运动员—大图、视频（对应赛事）"
+      ],
+      "rule": "箭头表示关系；斜杠末端为并列目标，分别成路径。"
+    },
+    {
+      "original_label": "赛事 → 大图、视频",
+      "normalized_paths": [
+        "关系知识—事件关系—赛事—大图、视频"
+      ],
+      "rule": "箭头表示关系；斜杠末端为并列目标，分别成路径。"
+    },
+    {
+      "original_label": "内容 → 球员/球队/比赛/赛事",
+      "normalized_paths": [
+        "关系知识—内容关系—内容—球员",
+        "关系知识—内容关系—内容—球队",
+        "关系知识—内容关系—内容—比赛",
+        "关系知识—内容关系—内容—赛事"
+      ],
+      "rule": "箭头表示关系；斜杠末端为并列目标，分别成路径。"
+    },
+    {
+      "original_label": "中文名/英文名、别名、国籍、出生日期/年龄、身高/体重、场上位置、球衣号码、当前球队、个人照片、个人简介、身价、薪资",
+      "normalized_paths": [
+        "专业背景知识—球员知识"
+      ],
+      "rule": "球员资料整体归类，不拆顿号或斜杠字段。"
+    },
+    {
+      "original_label": "基础资料：队徽、球队大图、全队合影、主客场球衣",
+      "normalized_paths": [
+        "专业背景知识—球队知识—基础资料—队徽",
+        "专业背景知识—球队知识—基础资料—球队大图",
+        "专业背景知识—球队知识—基础资料—全队合影",
+        "专业背景知识—球队知识—基础资料—主客场球衣"
+      ],
+      "rule": "保留已有前缀和明列字段；没有把球员整组资料拆开。"
+    },
+    {
+      "original_label": "球队成员：对应位置、球衣号码",
+      "normalized_paths": [
+        "专业背景知识—球队知识—球队成员—对应位置",
+        "专业背景知识—球队知识—球队成员—球衣号码"
+      ],
+      "rule": "保留已有前缀和明列字段；没有把球员整组资料拆开。"
+    },
+    {
+      "original_label": "球/器材坐标",
+      "normalized_paths": [
+        "AI资产—赛场实时数据—球坐标",
+        "AI资产—赛场实时数据—器材坐标"
+      ],
+      "rule": "并列对象或不同指标拆开；“统计”“坐标”按共享后缀补全，未新增原图未表达的概念。"
+    },
+    {
+      "original_label": "击球点/触球点",
+      "normalized_paths": [
+        "AI资产—赛场实时数据—击球点",
+        "AI资产—赛场实时数据—触球点"
+      ],
+      "rule": "并列对象或不同指标拆开；“统计”“坐标”按共享后缀补全，未新增原图未表达的概念。"
+    },
+    {
+      "original_label": "速度/加速度",
+      "normalized_paths": [
+        "AI资产—赛场实时数据—速度",
+        "AI资产—赛场实时数据—加速度"
+      ],
+      "rule": "并列对象或不同指标拆开；“统计”“坐标”按共享后缀补全，未新增原图未表达的概念。"
+    },
+    {
+      "original_label": "空间位置/阵型变化",
+      "normalized_paths": [
+        "AI资产—赛场实时数据—空间位置",
+        "AI资产—赛场实时数据—阵型变化"
+      ],
+      "rule": "并列对象或不同指标拆开；“统计”“坐标”按共享后缀补全，未新增原图未表达的概念。"
+    }
+  ],
+  "diagram_metadata": {
+    "title": "赛事事实知识、实时数据、实体关系数据、背景知识数据、动态内容知识 共享一套ID系统",
+    "title_handling": "总体说明，保留原意；不把标题中的词另建为知识层一级分类。共享ID不自动转换为缺失维度。",
+    "legend": [
+      {
+        "color": "土黄色/金黄色",
+        "caption": "已对齐进行中"
+      },
+      {
+        "color": "绿色",
+        "caption": "下一步规划待对齐"
+      },
+      {
+        "color": "红色",
+        "caption": "已接入"
+      },
+      {
+        "color": "浅粉色",
+        "caption": "需要进一步优化才能接入"
+      }
+    ],
+    "observed_highlights": [
+      {
+        "color": "亮黄色",
+        "labels": [
+          "赛事/赛季",
+          "排名/积分",
+          "人物 → 俱乐部/比赛统计成绩",
+          "球队 → 荣誉记录",
+          "赛事 → 历史记录",
+          "球队成员：对应位置、球衣号码"
+        ],
+        "interpretation": "用户已确认颜色不影响节点；只保存原图视觉记录。"
+      },
+      {
+        "color": "红色",
+        "labels": [
+          "人物 → 伤病事件",
+          "人物 → 转会事件",
+          "人物 → 荣誉记录"
+        ],
+        "interpretation": "原图红色图例文字为“已接入”；不是本次实时核验的系统状态"
+      },
+      {
+        "color": "浅粉色",
+        "labels": [
+          "运动员 → 球队",
+          "教练 → 球队",
+          "赛事 → 赞助商、商业规则"
+        ],
+        "interpretation": "原图浅粉色图例文字为“需要进一步优化才能接入”；不是本次实时核验的系统状态"
+      },
+      {
+        "color": "混合亮黄/浅粉",
+        "labels": [
+          "球员资料长文本节点",
+          "球队基础资料长文本节点"
+        ],
+        "interpretation": "不同字段有分段高亮，不能把整个文本框归成单一状态。仅记录图像中可辨字段。"
+      }
+    ],
+    "field_highlights": {
+      "专业背景知识—球员知识": {
+        "亮黄色": [
+          "中文名/英文名",
+          "别名",
+          "国籍",
+          "出生日期/年龄",
+          "身高/体重",
+          "场上位置",
+          "当前球队",
+          "个人照片",
+          "个人简介"
+        ],
+        "浅粉色": [
+          "球衣号码",
+          "身价",
+          "薪资"
+        ]
+      },
+      "专业背景知识—球队知识—基础资料": {
+        "亮黄色": [
+          "队徽"
+        ],
+        "浅粉色": [
+          "球队大图",
+          "全队合影",
+          "主客场球衣"
+        ]
+      }
+    },
+    "implementation_notes": [
+      {
+        "location": "赛事数据知识—赛事/赛季",
+        "text": "目前只包含足球，赛季暂时先参考这个范围：赛事数据-数据资产盘点；后续系统梳理",
+        "note": "蓝色文档标题只转录可见名称，未获得URL/文档内容，不推测链接。"
+      },
+      {
+        "location": "赛事数据知识—排名/积分",
+        "text": "确认一下接口"
+      },
+      {
+        "location": "关系知识—从属关系—运动员 → 球队",
+        "text": "添加时间范围后接入"
+      },
+      {
+        "location": "关系知识—从属关系—教练 → 球队",
+        "text": "添加时间范围后接入"
+      },
+      {
+        "location": "关系知识—事件关系—赛事 → 赞助商、商业规则",
+        "text": "暂时没有"
+      },
+      {
+        "location": "专业背景知识—赛事知识—基础资料",
+        "text": "头部团队、赛事特点",
+        "status": "用户已确认：举例说明，不作为分类子节点。"
+      },
+      {
+        "location": "专业背景知识—球员知识—资料长文本",
+        "text": "输入文本",
+        "note": "右侧灰色说明文字，不作为知识类别，也不是当前对助手的指令。"
+      }
+    ],
+    "status_limit": "用户确认颜色不影响节点。颜色及图例仅作原图记录，不影响分类保留、节点新增或系统能力判断。"
+  },
+  "pending_items": [],
+  "new_business_dimensions": [
+    "专业背景知识—球队知识—基础资料—成立时间"
+  ],
+  "counts": {
+    "top_level_branches": 6,
+    "normalized_endpoint_or_aggregate_paths": 80,
+    "paths_by_branch": {
+      "赛事数据知识": 15,
+      "关系知识": 20,
+      "专业背景知识": 17,
+      "动态内容知识": 7,
+      "AI资产": 20,
+      "联网搜数据": 1
+    },
+    "unresolved_items": 0,
+    "normalized_paths_from_original_diagram": 79,
+    "approved_additional_paths": 1
+  },
+  "user_confirmations": [
+    {
+      "item": "统计关联说明",
+      "original": "人物 → 俱乐部/比赛统计成绩",
+      "user_meaning": "通过球员可得知球队，也可以直接从球队进入；再取得球队背后的俱乐部及近期比赛统计成绩。",
+      "handling": "保留为查询关联/取数说明，不建立同名分类子层；不把球队与俱乐部等同，不擅自新增球队到俱乐部关系节点。"
+    },
+    {
+      "item": "基础资料举例",
+      "original": "头部团队、赛事特点",
+      "user_meaning": "举例说明。",
+      "handling": "只保留为“赛事知识—基础资料”的说明，不建立两个独立分类节点。"
+    },
+    {
+      "item": "容量",
+      "original": "赛事数据知识—比赛—容量",
+      "user_meaning": "比赛场地的客容量。",
+      "handling": "保留原图路径“赛事数据知识—比赛—容量”，增加“比赛场地客容量”的释义，不因含义澄清而改动父子关系。"
+    },
+    {
+      "item": "斜杠组合",
+      "original": "图中的斜杠组合标签",
+      "user_meaning": "根据含义拆分，可以分成多个部分时拆，不能时保留。",
+      "handling": "对并列对象或指标展开；共享的“统计”“坐标”等后缀按含义补全，显式保留原标签对应。球员资料整组优先遵守用户“不细分”的特别要求。"
+    },
+    {
+      "item": "颜色",
+      "original": "图例、高亮和状态颜色",
+      "user_meaning": "颜色不影响节点。",
+      "handling": "颜色仅作为原图记录留档，不影响节点是否保留、路径是否成立或缺失判断。"
+    },
+    {
+      "item": "球员资料",
+      "original": "中文名/英文名、别名、国籍、出生日期/年龄、身高/体重、场上位置、球衣号码、当前球队、个人照片、个人简介、身价、薪资",
+      "user_meaning": "这组资料是一个节点，不用细分，都是球员知识。",
+      "handling": "整组统一标为“专业背景知识—球员知识”，保留资料原文作为该聚合节点说明；不再生成国籍、薪资等字段级target。原图另列的“技术特色”“人物故事”仍按原图保留。"
+    },
+    {
+      "item": "球队成立时间",
+      "original": null,
+      "user_meaning": "在“球队基础资料”下单列“成立时间”",
+      "handling": "专业背景知识—球队知识—基础资料—成立时间。用于俱乐部成立年月日或年份，与更名日期区分。"
+    }
+  ],
+  "query_association_notes": [
+    {
+      "source_label": "人物 → 俱乐部/比赛统计成绩",
+      "source_parent": "赛事数据知识—球员/球队统计",
+      "meaning": "球员可定位球队，也可从球队直接进入；再查球队背后的俱乐部以及近期比赛统计成绩。",
+      "entry_options": [
+        "球员→球队",
+        "球队"
+      ],
+      "parallel_followups": [
+        "球队→背后的俱乐部",
+        "球队→近期比赛统计成绩"
+      ],
+      "classification_limit": "这是查询关联说明，不新增同名分类，不自动推定球队与俱乐部为同一实体，也不凭此补造原图关系节点。"
+    }
+  ],
+  "aggregate_nodes": [
+    {
+      "normalized_path": "专业背景知识—球员知识",
+      "original_fields_text": "中文名/英文名、别名、国籍、出生日期/年龄、身高/体重、场上位置、球衣号码、当前球队、个人照片、个人简介、身价、薪资",
+      "field_paths_enabled": false,
+      "separate_existing_children": [
+        "技术特色",
+        "人物故事"
+      ],
+      "note": "资料长文本统一归该聚合节点；另两个原图独立子节点按原样保留。"
+    }
+  ]
+}

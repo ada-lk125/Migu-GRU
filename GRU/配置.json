@@ -1,0 +1,10 @@
+{
+  "version": "10123-A3",
+  "threshold": 0.4,
+  "files": {
+    "词表.json": "dc5d0d23875285e911846609d1e5d261ab9e92ac18cf1fe9ae4bcb8c0bc5f528",
+    "par.pt": "61e9508b558df87efbfe703c18084c07c7f4b256d13fb5a37d243371c6a68fbb",
+    "目录.json": "03325d870c722c30dfad4257105c8fcad6937122b0ee36e2032e1762df734784",
+    "seq.pt": "d40ac074e3204dcebdcd127e73410b73691b11c638be022399b535efeb31b609"
+  }
+}
