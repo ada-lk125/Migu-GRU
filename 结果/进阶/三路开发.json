@@ -1,0 +1,342 @@
+{
+ "原": {
+  "42": {
+   "轻量": {
+    "n": 101,
+    "ok": 72,
+    "single": 75,
+    "singleok": 62,
+    "multi": 26,
+    "multiok": 10,
+    "miss": 16,
+    "extra": 4
+   },
+   "卷积": {
+    "n": 101,
+    "ok": 71,
+    "single": 75,
+    "singleok": 58,
+    "multi": 26,
+    "multiok": 13,
+    "miss": 13,
+    "extra": 6
+   },
+   "语义": {
+    "n": 101,
+    "ok": 69,
+    "single": 75,
+    "singleok": 59,
+    "multi": 26,
+    "multiok": 10,
+    "miss": 16,
+    "extra": 7
+   },
+   "三路": {
+    "n": 101,
+    "ok": 75,
+    "single": 75,
+    "singleok": 63,
+    "multi": 26,
+    "multiok": 12,
+    "miss": 14,
+    "extra": 4
+   }
+  },
+  "43": {
+   "轻量": {
+    "n": 101,
+    "ok": 68,
+    "single": 75,
+    "singleok": 59,
+    "multi": 26,
+    "multiok": 9,
+    "miss": 17,
+    "extra": 4
+   },
+   "卷积": {
+    "n": 101,
+    "ok": 66,
+    "single": 75,
+    "singleok": 56,
+    "multi": 26,
+    "multiok": 10,
+    "miss": 16,
+    "extra": 6
+   },
+   "语义": {
+    "n": 101,
+    "ok": 69,
+    "single": 75,
+    "singleok": 59,
+    "multi": 26,
+    "multiok": 10,
+    "miss": 16,
+    "extra": 7
+   },
+   "三路": {
+    "n": 101,
+    "ok": 70,
+    "single": 75,
+    "singleok": 59,
+    "multi": 26,
+    "multiok": 11,
+    "miss": 15,
+    "extra": 7
+   }
+  },
+  "44": {
+   "轻量": {
+    "n": 101,
+    "ok": 69,
+    "single": 75,
+    "singleok": 57,
+    "multi": 26,
+    "multiok": 12,
+    "miss": 14,
+    "extra": 6
+   },
+   "卷积": {
+    "n": 101,
+    "ok": 67,
+    "single": 75,
+    "singleok": 57,
+    "multi": 26,
+    "multiok": 10,
+    "miss": 16,
+    "extra": 8
+   },
+   "语义": {
+    "n": 101,
+    "ok": 69,
+    "single": 75,
+    "singleok": 60,
+    "multi": 26,
+    "multiok": 9,
+    "miss": 17,
+    "extra": 7
+   },
+   "三路": {
+    "n": 101,
+    "ok": 69,
+    "single": 75,
+    "singleok": 58,
+    "multi": 26,
+    "multiok": 11,
+    "miss": 15,
+    "extra": 8
+   }
+  },
+  "合并": {
+   "轻量": {
+    "n": 101,
+    "ok": 74,
+    "single": 75,
+    "singleok": 62,
+    "multi": 26,
+    "multiok": 12,
+    "miss": 14,
+    "extra": 3
+   },
+   "卷积": {
+    "n": 101,
+    "ok": 72,
+    "single": 75,
+    "singleok": 61,
+    "multi": 26,
+    "multiok": 11,
+    "miss": 15,
+    "extra": 3
+   },
+   "语义": {
+    "n": 101,
+    "ok": 72,
+    "single": 75,
+    "singleok": 61,
+    "multi": 26,
+    "multiok": 11,
+    "miss": 15,
+    "extra": 6
+   },
+   "三路": {
+    "n": 101,
+    "ok": 75,
+    "single": 75,
+    "singleok": 63,
+    "multi": 26,
+    "multiok": 12,
+    "miss": 14,
+    "extra": 4
+   }
+  }
+ },
+ "补": {
+  "42": {
+   "轻量": {
+    "n": 101,
+    "ok": 74,
+    "single": 75,
+    "singleok": 63,
+    "multi": 26,
+    "multiok": 11,
+    "miss": 15,
+    "extra": 3
+   },
+   "卷积": {
+    "n": 101,
+    "ok": 70,
+    "single": 75,
+    "singleok": 58,
+    "multi": 26,
+    "multiok": 12,
+    "miss": 14,
+    "extra": 6
+   },
+   "语义": {
+    "n": 101,
+    "ok": 71,
+    "single": 75,
+    "singleok": 59,
+    "multi": 26,
+    "multiok": 12,
+    "miss": 14,
+    "extra": 7
+   },
+   "三路": {
+    "n": 101,
+    "ok": 73,
+    "single": 75,
+    "singleok": 60,
+    "multi": 26,
+    "multiok": 13,
+    "miss": 13,
+    "extra": 6
+   }
+  },
+  "43": {
+   "轻量": {
+    "n": 101,
+    "ok": 68,
+    "single": 75,
+    "singleok": 58,
+    "multi": 26,
+    "multiok": 10,
+    "miss": 16,
+    "extra": 5
+   },
+   "卷积": {
+    "n": 101,
+    "ok": 70,
+    "single": 75,
+    "singleok": 59,
+    "multi": 26,
+    "multiok": 11,
+    "miss": 15,
+    "extra": 5
+   },
+   "语义": {
+    "n": 101,
+    "ok": 70,
+    "single": 75,
+    "singleok": 60,
+    "multi": 26,
+    "multiok": 10,
+    "miss": 16,
+    "extra": 6
+   },
+   "三路": {
+    "n": 101,
+    "ok": 72,
+    "single": 75,
+    "singleok": 61,
+    "multi": 26,
+    "multiok": 11,
+    "miss": 15,
+    "extra": 6
+   }
+  },
+  "44": {
+   "轻量": {
+    "n": 101,
+    "ok": 67,
+    "single": 75,
+    "singleok": 55,
+    "multi": 26,
+    "multiok": 12,
+    "miss": 14,
+    "extra": 8
+   },
+   "卷积": {
+    "n": 101,
+    "ok": 69,
+    "single": 75,
+    "singleok": 57,
+    "multi": 26,
+    "multiok": 12,
+    "miss": 14,
+    "extra": 7
+   },
+   "语义": {
+    "n": 101,
+    "ok": 68,
+    "single": 75,
+    "singleok": 59,
+    "multi": 26,
+    "multiok": 9,
+    "miss": 17,
+    "extra": 8
+   },
+   "三路": {
+    "n": 101,
+    "ok": 71,
+    "single": 75,
+    "singleok": 59,
+    "multi": 26,
+    "multiok": 12,
+    "miss": 14,
+    "extra": 7
+   }
+  },
+  "合并": {
+   "轻量": {
+    "n": 101,
+    "ok": 72,
+    "single": 75,
+    "singleok": 59,
+    "multi": 26,
+    "multiok": 13,
+    "miss": 13,
+    "extra": 6
+   },
+   "卷积": {
+    "n": 101,
+    "ok": 71,
+    "single": 75,
+    "singleok": 60,
+    "multi": 26,
+    "multiok": 11,
+    "miss": 15,
+    "extra": 5
+   },
+   "语义": {
+    "n": 101,
+    "ok": 70,
+    "single": 75,
+    "singleok": 60,
+    "multi": 26,
+    "multiok": 10,
+    "miss": 16,
+    "extra": 8
+   },
+   "三路": {
+    "n": 101,
+    "ok": 75,
+    "single": 75,
+    "singleok": 63,
+    "multi": 26,
+    "multiok": 12,
+    "miss": 14,
+    "extra": 4
+   }
+  }
+ }
+}

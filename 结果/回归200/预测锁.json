@@ -1,0 +1,15 @@
+{
+  "结果/回归200/逐项预测/关键词.jsonl": "503b80912c494913c30ade3adc4857dc243d7572d2215bfe887b0e84baf9fbce",
+  "结果/回归200/逐项预测/A3.jsonl": "c95a382b5afffe99eebdc206701e59c5e051305e1f8e8cfa09a08b6a5b0972b6",
+  "结果/回归200/逐项预测/轻量.jsonl": "4466b314d5de0673da84c25f3bed083595ae5876d656cf6dab7d77f4f6c71fad",
+  "结果/回归200/逐项预测/候选.jsonl": "0c92668e36baef358e1aa793f241d0b8fb9ad8c9dc900160eb9256864dcc6c63",
+  "结果/回归200/逐项预测/并行GRU.jsonl": "f037f61558687c64dfd7ca145fa16fda74dbc36d68cc02574f3eb9248ec91962",
+  "结果/回归200/逐项预测/微调BGE.jsonl": "f632f8d7ff73319aea7dc4595af073a56d652b0bfa10732a68758aaca04626af",
+  "结果/回归200/逐项预测/路径融合.jsonl": "db281a756cc3bfce481fc1c1dab38eb4549553a3f65cb3e93379bb846387e153",
+  "结果/回归200/逐项预测/综合融合.jsonl": "a714165be9dd134eef8c5c5529064452cd0eff56ed15b1fd3db9b91bea0eecb4",
+  "结果/回归200/逐项预测/Granite.jsonl": "583841ae39e08802bb5cbaed565a53cf2f02ca49efdbcb63a94ec72e025a624d",
+  "结果/回归200/逐项预测/Qwen.jsonl": "1f3f0ab3778e0af651781498084b6849875f1030ce01b4514e8dd9b970c90a68",
+  "结果/回归200/Qwen候选.json": "1b85205885810355d1797ac879be6b78704f486cac07d50907f5ef3ec8a8c7d9",
+  "结果/回归200/开发候选.json": "22eb42891f9fadc38929fc8899c08968aabd5db44b35a4d79d37eb79d95db196",
+  "结果/回归200/路径分数.npz": "bf4768f884ee48a9846744e2d6c7f946e014f6d2a479ef092f99d257599d4d58"
+}

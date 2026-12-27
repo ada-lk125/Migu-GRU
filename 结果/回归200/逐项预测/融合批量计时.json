@@ -1,0 +1,10 @@
+{
+  "200题总秒_含加载": 6.986,
+  "摘要": {
+    "A3.jsonl": "c95a382b5afffe99eebdc206701e59c5e051305e1f8e8cfa09a08b6a5b0972b6",
+    "综合融合.jsonl": "a714165be9dd134eef8c5c5529064452cd0eff56ed15b1fd3db9b91bea0eecb4",
+    "微调BGE.jsonl": "f632f8d7ff73319aea7dc4595af073a56d652b0bfa10732a68758aaca04626af",
+    "路径融合.jsonl": "db281a756cc3bfce481fc1c1dab38eb4549553a3f65cb3e93379bb846387e153",
+    "Granite.jsonl": "583841ae39e08802bb5cbaed565a53cf2f02ca49efdbcb63a94ec72e025a624d"
+  }
+}

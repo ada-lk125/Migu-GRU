@@ -1,0 +1,31 @@
+{
+  "小鹰": {
+    "版本": [
+      "microsoft/harrier-oss-v1-270m",
+      "31de22b673913c7d658c0f03f792d77c2dcf8ebd"
+    ],
+    "权重": [
+      "90933b6826b61afd9331e0ebe3c0598b421a32eda5fb301a114fe36f306cb51a"
+    ],
+    "元数据": {
+      "config.json": "f77ed9972d4c5d69e58c4e1ee831d8e38bdbacfa358dfe0ce9a9d1885528976c",
+      "special_tokens_map.json": "2f7b0adf4fb469770bb1490e3e35df87b1dc578246c5e7e6fc76ecf33213a397",
+      "tokenizer.json": "6852f8d561078cc0cebe70ca03c5bfdd0d60a45f9d2e0e1e4cc05b68e9ec329e",
+      "tokenizer_config.json": "0227c7691ee78ae2e96b0cb7088a29caa74edb7be592d36d9479086b0bac403d"
+    }
+  },
+  "4": {
+    "版本": [
+      "0e7ffd5c629ef7719d4cbc04069232580bfa9d9c",
+      [
+        "5fb9acd0246866381cf8c5c354c6db1019f6498eec4ccb4f5edcc71ffeacb2db"
+      ]
+    ],
+    "元数据": {
+      "chat_template.jinja": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+      "config.json": "f3efc81b2ea8d96a45301037d3ccccbcccdef44a961845c87f286aaddbc6eaaa",
+      "tokenizer.json": "87a7830d63fcf43bf241c3c5242e96e62dd3fdc29224ca26fed8ea333db72de4",
+      "tokenizer_config.json": "e98f1901ac6f0adff67b1d540bfa0c36ac1a0cf59eb72ed78146ef89aafa1182"
+    }
+  }
+}

@@ -14,4 +14,10 @@ data/
 *.csv.gz
 *.jsonl
 *.xlsx
-研究成果.html
+
+/log_fetch_parse.py
+/数据处理/log_fetch_parse.py
+/结果/*.npz
+/候选/
+/结果/
+/数据/

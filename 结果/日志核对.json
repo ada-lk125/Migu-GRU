@@ -1,0 +1,78 @@
+{
+ "初次": {
+  "recorded_at": "2026-12-27T11:12:03+08:00",
+  "source": "log_fetch_parse.py",
+  "scope": "STARTER 主查询，未请求详情、答案或历史。",
+  "range_start": "2026-12-22T19:00:00+08:00",
+  "range_end_exclusive": "2026-12-22T19:01:00+08:00",
+  "attempts_per_call": 3,
+  "calls": [
+   {
+    "query": "video",
+    "timeout_s": 8,
+    "page_size": 50,
+    "page": 0,
+    "final_http_status": 502,
+    "runner": "原脚本服务方法"
+   },
+   {
+    "query": "miguvideo",
+    "timeout_s": 8,
+    "page_size": 10,
+    "page": 0,
+    "final_http_status": 502,
+    "runner": "原脚本服务方法"
+   },
+   {
+    "query": "out",
+    "timeout_s": 8,
+    "page_size": 10,
+    "page": 0,
+    "final_http_status": 502,
+    "runner": "原脚本服务方法"
+   },
+   {
+    "query": "miguvideo",
+    "timeout_s": 30,
+    "page_size": 500,
+    "page": 0,
+    "final_http_status": 502,
+    "runner": "原脚本服务方法"
+   },
+   {
+    "query": "video",
+    "timeout_s": 30,
+    "page_size": 500,
+    "page": 0,
+    "final_http_status": 502,
+    "runner": "提取新日志.py"
+   }
+  ],
+  "status": "failed",
+  "rows_saved": 0,
+  "available_rows": null,
+  "remarks": "接口最终均返回 HTTP 502。未获得可解析响应，数据量未知，不能当作零命中。当前主查询未投影会话号，缺失时保持空值。请求哈希仅用于请求去重。",
+  "offline_test": "仅使用模拟数据验证时间边界、去重、会话号缺失、常见敏感模式过滤、输出字段和文件权限。未保留测试样本。"
+ },
+ "另两次": [
+  {
+   "北京时间起点": "2026-12-25 20:00:00",
+   "秒数": 60,
+   "query": "miguvideo",
+   "error": "RuntimeError",
+   "http": 502,
+   "saved": 0
+  },
+  {
+   "北京时间起点": "2026-12-26 19:30:00",
+   "秒数": 60,
+   "query": "video",
+   "error": "RuntimeError",
+   "http": 502,
+   "saved": 0
+  }
+ ],
+ "性质": "7 次请求最终均为 502。未能确认真实命中数量或会话覆盖。历史文件 132203 行仅有 input。",
+ "正式新题": 0,
+ "独立题缺口": 500
+}
