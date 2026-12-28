@@ -1,0 +1,171 @@
+{
+ "首选": "双语义",
+ "对照": {
+  "原": {
+   "cut": 0.4,
+   "n": 301,
+   "ok": 273,
+   "single": 271,
+   "singleok": 256,
+   "multi": 30,
+   "multiok": 17,
+   "miss": 13,
+   "extra": 6
+  },
+  "扩": {
+   "cut": 0.4,
+   "n": 301,
+   "ok": 275,
+   "single": 271,
+   "singleok": 257,
+   "multi": 30,
+   "multiok": 18,
+   "miss": 12,
+   "extra": 4
+  },
+  "组合": {
+   "cut": 0.4,
+   "n": 301,
+   "ok": 276,
+   "single": 271,
+   "singleok": 260,
+   "multi": 30,
+   "multiok": 16,
+   "miss": 14,
+   "extra": 2
+  },
+  "千问": {
+   "cut": 0.5,
+   "n": 301,
+   "ok": 278,
+   "single": 271,
+   "singleok": 262,
+   "multi": 30,
+   "multiok": 16,
+   "miss": 14,
+   "extra": 2
+  },
+  "近邻": {
+   "cut": 0.4,
+   "n": 301,
+   "ok": 218,
+   "single": 271,
+   "singleok": 212,
+   "multi": 30,
+   "multiok": 6,
+   "miss": 23,
+   "extra": 10
+  },
+  "折外融合": {
+   "cut": 0.45,
+   "n": 301,
+   "ok": 277,
+   "single": 271,
+   "singleok": 261,
+   "multi": 30,
+   "multiok": 16,
+   "miss": 14,
+   "extra": 1
+  },
+  "GRU": {
+   "cut": 0.4,
+   "n": 301,
+   "ok": 277,
+   "single": 271,
+   "singleok": 260,
+   "multi": 30,
+   "multiok": 17,
+   "miss": 13,
+   "extra": 4
+  },
+  "协同GRU": {
+   "cut": 0.4,
+   "n": 301,
+   "ok": 276,
+   "single": 271,
+   "singleok": 259,
+   "multi": 30,
+   "multiok": 17,
+   "miss": 13,
+   "extra": 5
+  },
+  "等权": {
+   "cut": 0.4,
+   "n": 301,
+   "ok": 275,
+   "single": 271,
+   "singleok": 257,
+   "multi": 30,
+   "multiok": 18,
+   "miss": 12,
+   "extra": 5
+  },
+  "协同融合": {
+   "cut": 0.45,
+   "n": 301,
+   "ok": 277,
+   "single": 271,
+   "singleok": 260,
+   "multi": 30,
+   "multiok": 17,
+   "miss": 13,
+   "extra": 3
+  },
+  "双语义": {
+   "cut": 0.4,
+   "n": 301,
+   "ok": 281,
+   "single": 271,
+   "singleok": 262,
+   "multi": 30,
+   "multiok": 19,
+   "miss": 11,
+   "extra": 2
+  },
+  "跨模型": {
+   "cut": 0.35,
+   "n": 301,
+   "ok": 279,
+   "single": 271,
+   "singleok": 260,
+   "multi": 30,
+   "multiok": 19,
+   "miss": 11,
+   "extra": 3
+  },
+  "局部卷积": {
+   "cut": 0.5,
+   "n": 301,
+   "ok": 272,
+   "single": 271,
+   "singleok": 256,
+   "multi": 30,
+   "multiok": 16,
+   "miss": 14,
+   "extra": 5
+  },
+  "局部协同": {
+   "cut": 0.35,
+   "n": 301,
+   "ok": 276,
+   "single": 271,
+   "singleok": 258,
+   "multi": 30,
+   "multiok": 18,
+   "miss": 12,
+   "extra": 5
+  },
+  "四路": {
+   "cut": 0.3,
+   "n": 301,
+   "ok": 277,
+   "single": 271,
+   "singleok": 258,
+   "multi": 30,
+   "multiok": 19,
+   "miss": 11,
+   "extra": 6
+  }
+ },
+ "附加方案": "开发首选分数与复核联合各半，门槛取平均值，预设探索组，不用于选参"
+}

@@ -1,0 +1,52 @@
+{
+ "扩": {
+  "n": 301,
+  "ok": 275,
+  "single": 271,
+  "singleok": 259,
+  "multi": 30,
+  "multiok": 16,
+  "miss": 14,
+  "extra": 4
+ },
+ "千问": {
+  "n": 301,
+  "ok": 278,
+  "single": 271,
+  "singleok": 260,
+  "multi": 30,
+  "multiok": 18,
+  "miss": 12,
+  "extra": 3
+ },
+ "双语义": {
+  "n": 301,
+  "ok": 281,
+  "single": 271,
+  "singleok": 262,
+  "multi": 30,
+  "multiok": 19,
+  "miss": 11,
+  "extra": 3
+ },
+ "GRU": {
+  "n": 301,
+  "ok": 273,
+  "single": 271,
+  "singleok": 256,
+  "multi": 30,
+  "multiok": 17,
+  "miss": 13,
+  "extra": 7
+ },
+ "协同GRU": {
+  "n": 301,
+  "ok": 273,
+  "single": 271,
+  "singleok": 256,
+  "multi": 30,
+  "multiok": 17,
+  "miss": 13,
+  "extra": 7
+ }
+}
